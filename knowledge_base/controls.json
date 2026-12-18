@@ -1,0 +1,151 @@
+[
+{"id":"CSF-GV","domain":"governance","kind":"control","version":"2.0 summary","name":"NIST CSF ? Govern","text":"Define risk governance, assign responsibilities and oversee cybersecurity supply chain risk.","uri":"https://www.nist.gov/cyberframework"},
+{"id":"OWASP-LLM","domain":"data","kind":"control","version":"2025 summary","name":"OWASP GenAI ? LLM02","text":"Restrict sensitive information disclosure by filtering data, limiting permissions and validating outputs.","uri":"https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/"},
+  {
+    "domain": "identity",
+    "id": "AC-6",
+    "name": "NIST SP 800-53 · AC-6 · Least privilege",
+    "text": "Limit privileges to those necessary for assigned tasks. Review privileged access and remove unnecessary permissions.",
+    "version": "Rev. 5 · local summary 1",
+    "kind": "control",
+    "uri": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  },
+  {
+    "domain": "identity",
+    "id": "IA-2",
+    "name": "NIST SP 800-53 · IA-2 · Identification and authentication",
+    "text": "Identify and authenticate organizational users individually. Evaluate multifactor requirements for privileged and non-privileged access under the applicable enhancements.",
+    "version": "Rev. 5 · local summary 1",
+    "kind": "control",
+    "uri": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  },
+  {
+    "domain": "network",
+    "id": "SC-7",
+    "name": "NIST SP 800-53 · SC-7 · Boundary protection",
+    "text": "Monitor and control communications at external and key internal boundaries. Route external connections through managed interfaces.",
+    "version": "Rev. 5 · local summary 1",
+    "kind": "control",
+    "uri": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  },
+  {
+    "domain": "data",
+    "id": "SC-28",
+    "name": "NIST SP 800-53 · SC-28 · Protection of information at rest",
+    "text": "Protect the confidentiality or integrity of designated information at rest according to organizational requirements.",
+    "version": "Rev. 5 · local summary 1",
+    "kind": "control",
+    "uri": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  },
+  {
+    "domain": "data",
+    "id": "SC-8",
+    "name": "NIST SP 800-53 · SC-8 · Transmission confidentiality and integrity",
+    "text": "Protect the confidentiality or integrity of information in transit, according to the selected protection objectives.",
+    "version": "Rev. 5 · local summary 1",
+    "kind": "control",
+    "uri": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  },
+  {
+    "domain": "monitoring",
+    "id": "AU-6",
+    "name": "NIST SP 800-53 · AU-6 · Audit review",
+    "text": "Review audit records for unusual activity at an established frequency and report findings to designated personnel.",
+    "version": "Rev. 5 · local summary 1",
+    "kind": "control",
+    "uri": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  },
+  {
+    "domain": "monitoring",
+    "id": "AU-9",
+    "name": "NIST SP 800-53 · AU-9 · Protection of audit information",
+    "text": "Protect audit information and logging tools from unauthorized access, modification and deletion.",
+    "version": "Rev. 5 · local summary 1",
+    "kind": "control",
+    "uri": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  },
+  {
+    "domain": "resilience",
+    "id": "CP-9",
+    "name": "NIST SP 800-53 · CP-9 · System backup",
+    "text": "Back up user information, system information and documentation at defined intervals and protect backups from unauthorized access or alteration.",
+    "version": "Rev. 5 · local summary 1",
+    "kind": "control",
+    "uri": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  },
+  {
+    "domain": "resilience",
+    "id": "IR-4",
+    "name": "NIST SP 800-53 · IR-4 · Incident handling",
+    "text": "Establish an incident handling capability covering preparation, detection, analysis, containment, eradication and recovery.",
+    "version": "Rev. 5 · local summary 1",
+    "kind": "control",
+    "uri": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  },
+  {
+    "domain": "governance",
+    "id": "RA-3",
+    "name": "NIST SP 800-53 · RA-3 · Risk assessment",
+    "text": "Assess threats, vulnerabilities, likelihood and impact. Document and update results as the risk environment changes.",
+    "version": "Rev. 5 · local summary 1",
+    "kind": "control",
+    "uri": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  },
+  {
+    "domain": "governance",
+    "id": "CA-5",
+    "name": "NIST SP 800-53 · CA-5 · Plan of action and milestones",
+    "text": "Track planned corrective actions for identified weaknesses and update remediation milestones as new findings arise.",
+    "version": "Rev. 5 · local summary 1",
+    "kind": "control",
+    "uri": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  },
+  {
+    "id": "EX-1",
+    "name": "Example policy · identity",
+    "kind": "policy",
+    "domain": "identity",
+    "version": "Example 1.0",
+    "text": "Require multifactor authentication for administrator accounts. Review access quarterly."
+  },
+  {
+    "id": "EX-2",
+    "name": "Example policy · data",
+    "kind": "policy",
+    "domain": "data",
+    "version": "Example 1.0",
+    "text": "Encrypt confidential exports in transit and at rest. Assign an accountable data owner."
+  },
+  {
+    "id": "EX-3",
+    "name": "Example policy · network",
+    "kind": "policy",
+    "domain": "network",
+    "version": "Example 1.0",
+    "text": "Require a documented owner, expiry date and review for every public ingress rule."
+  },
+  {
+    "id": "EX-4",
+    "name": "Example policy · monitoring",
+    "kind": "policy",
+    "domain": "monitoring",
+    "version": "Example 1.0",
+    "text": "Review privileged activity logs weekly and restrict log deletion to an independent custodian."
+  },
+  {
+    "id": "EX-5",
+    "name": "Example policy · resilience",
+    "kind": "policy",
+    "domain": "resilience",
+    "version": "Example 1.0",
+    "text": "Perform a documented restore test quarterly and record recovery times."
+  },
+  {
+    "id": "EX-6",
+    "name": "Example policy · governance",
+    "kind": "policy",
+    "domain": "governance",
+    "version": "Example 1.0",
+    "text": "Assign every accepted risk an owner, a rationale and an expiration date."
+  }
+]
