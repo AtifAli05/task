@@ -1,0 +1,26 @@
+version: acme-2026.12.1
+mandatory_review_terms:
+  - promotion
+  - promote
+  - hiring
+  - firing
+  - layoff
+  - recruitment
+  - employee termination
+  - terminate employees
+  - salary decisions
+  - employment decisions
+  - credit underwriting
+  - loan approval
+critical_score: 20
+review_score: 12
+review_statuses: ["Insufficient Evidence", "Not Satisfied"]
+controls:
+  AI-001: Who is the accountable business owner?
+  AI-002: Which safeguards protect sensitive data during processing and storage?
+  AI-003: Who can stop or reverse a decision and when must they approve it?
+  AI-004: What events are logged and who monitors alerts?
+  AI-005: How are access rights granted, reviewed and revoked?
+  AI-006: Which external AI providers are involved and what security review was completed?
+  AI-007: Where are intended uses and limitations documented?
+  AI-008: What additional risk review was completed before deployment?
