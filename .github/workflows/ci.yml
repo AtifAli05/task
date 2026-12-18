@@ -1,0 +1,52 @@
+name: SentinelAI checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.14.0"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install and check Python
+        working-directory: backend
+        run: |
+          uv sync --locked
+          uv run ruff check app migrations ../tests ../scripts ../evaluation
+          uv run ruff format --check app migrations ../tests ../scripts ../evaluation
+      - name: Start disposable integration services
+        run: |
+          backend/.venv/bin/python scripts/bootstrap.py
+          docker compose config --quiet
+          docker compose -f compose.yaml -f infrastructure/ci.yaml up -d --wait db redis
+      - name: Exercise schema, ranking and application contracts
+        working-directory: backend
+        env:
+          DB_HOST: 127.0.0.1
+          REDIS_HOST: 127.0.0.1
+          ENCODER_DIR: ../.local/models
+          INTEGRATION: "1"
+        run: |
+          uv run alembic upgrade head
+          uv run alembic check
+          uv run python ../scripts/fetch_encoder.py "$ENCODER_DIR"
+          uv run python ../scripts/fetch_embedding.py "$ENCODER_DIR"
+          uv run pytest ../tests -q
+      - name: Build and test workspace
+        working-directory: frontend
+        run: |
+          npm ci
+          npm test
+          npm run typecheck
+          npm run build
+          ../backend/.venv/bin/python ../scripts/smoke.py
+      - name: Validate container builds
+        run: docker compose build api worker web
