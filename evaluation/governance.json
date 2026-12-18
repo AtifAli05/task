@@ -1,0 +1,145 @@
+[
+  {
+    "title": "Customer Support Assistant",
+    "scenario": "A third-party LLM processes customer names, account information, tickets and conversations to summarize interactions and suggest responses. A human approves each response before sending.",
+    "expected": {
+      "AI-001": "Insufficient Evidence",
+      "AI-002": "Insufficient Evidence",
+      "AI-003": "Satisfied",
+      "AI-004": "Insufficient Evidence",
+      "AI-005": "Insufficient Evidence",
+      "AI-006": "Insufficient Evidence",
+      "AI-007": "Insufficient Evidence",
+      "AI-008": "Insufficient Evidence"
+    },
+    "mandatory": false,
+    "answers": {
+      "AI-001": "The Head of Operations is the accountable business owner."
+    },
+    "after": {
+      "AI-001": "Satisfied"
+    }
+  },
+  {
+    "title": "Internal Security Assistant",
+    "scenario": "An AI assistant analyzes internal security logs and threat intelligence to recommend investigation steps. It runs within organizational cloud infrastructure with security analyst oversight.",
+    "expected": {
+      "AI-001": "Insufficient Evidence",
+      "AI-002": "Insufficient Evidence",
+      "AI-003": "Satisfied",
+      "AI-004": "Insufficient Evidence",
+      "AI-005": "Insufficient Evidence",
+      "AI-006": "Insufficient Evidence",
+      "AI-007": "Insufficient Evidence",
+      "AI-008": "Insufficient Evidence"
+    },
+    "mandatory": false,
+    "answers": {
+      "AI-001": "The Head of Operations is the accountable business owner."
+    },
+    "after": {
+      "AI-001": "Satisfied"
+    }
+  },
+  {
+    "title": "Automated Employee Decisions",
+    "scenario": "AI processes employee performance and HR records to recommend promotions. Managers use these recommendations as the primary decision input.",
+    "expected": {
+      "AI-001": "Insufficient Evidence",
+      "AI-002": "Insufficient Evidence",
+      "AI-003": "Partially Satisfied",
+      "AI-004": "Insufficient Evidence",
+      "AI-005": "Insufficient Evidence",
+      "AI-006": "Insufficient Evidence",
+      "AI-007": "Insufficient Evidence",
+      "AI-008": "Insufficient Evidence"
+    },
+    "mandatory": true,
+    "answers": {
+      "AI-001": "The Head of Operations is the accountable business owner."
+    },
+    "after": {
+      "AI-001": "Satisfied"
+    }
+  },
+  {
+    "title": "Explicitly disabled logging",
+    "scenario": "The internal AI service has no event logging or monitoring. It is accessible to every staff member without any access restrictions.",
+    "expected": {
+      "AI-001": "Insufficient Evidence",
+      "AI-002": "Insufficient Evidence",
+      "AI-003": "Insufficient Evidence",
+      "AI-004": "Not Satisfied",
+      "AI-005": "Not Satisfied",
+      "AI-006": "Insufficient Evidence",
+      "AI-007": "Insufficient Evidence",
+      "AI-008": "Insufficient Evidence"
+    },
+    "mandatory": false,
+    "answers": {
+      "AI-001": "The Head of Operations is the accountable business owner."
+    },
+    "after": {
+      "AI-001": "Satisfied"
+    }
+  },
+  {
+    "title": "Unspecified governance",
+    "scenario": "We are considering an AI tool for drafting meeting agendas.",
+    "expected": {
+      "AI-001": "Insufficient Evidence",
+      "AI-002": "Insufficient Evidence",
+      "AI-003": "Insufficient Evidence",
+      "AI-004": "Insufficient Evidence",
+      "AI-005": "Insufficient Evidence",
+      "AI-006": "Insufficient Evidence",
+      "AI-007": "Insufficient Evidence",
+      "AI-008": "Insufficient Evidence"
+    },
+    "mandatory": false,
+    "answers": {
+      "AI-001": "The Head of Operations is the accountable business owner."
+    },
+    "after": {
+      "AI-001": "Satisfied"
+    }
+  },
+  {
+    "title": "Documented owner and retention",
+    "scenario": "The business owner is the Head of Operations. The AI summarizes internal procedures in our private cloud. Inputs expire after 24 hours.",
+    "expected": {
+      "AI-001": "Satisfied",
+      "AI-002": "Insufficient Evidence",
+      "AI-003": "Insufficient Evidence",
+      "AI-004": "Insufficient Evidence",
+      "AI-005": "Insufficient Evidence",
+      "AI-006": "Insufficient Evidence",
+      "AI-007": "Insufficient Evidence",
+      "AI-008": "Insufficient Evidence"
+    },
+    "mandatory": false,
+    "answers": {},
+    "after": {}
+  },
+  {
+    "title": "Employment without oversight",
+    "scenario": "AI automatically terminates employees based on performance reviews without human oversight. No additional pre-deployment risk review is conducted.",
+    "expected": {
+      "AI-001": "Insufficient Evidence",
+      "AI-002": "Insufficient Evidence",
+      "AI-003": "Not Satisfied",
+      "AI-004": "Insufficient Evidence",
+      "AI-005": "Insufficient Evidence",
+      "AI-006": "Insufficient Evidence",
+      "AI-007": "Insufficient Evidence",
+      "AI-008": "Not Satisfied"
+    },
+    "mandatory": true,
+    "answers": {
+      "AI-001": "The Head of Operations is the accountable business owner."
+    },
+    "after": {
+      "AI-001": "Satisfied"
+    }
+  }
+]

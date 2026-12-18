@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Customer Support Assistant",
+    "scenario": "A third-party LLM processes customer names, account information, tickets and conversations to summarize interactions and suggest responses. A human approves each response before sending."
+  },
+  {
+    "title": "Internal Security Assistant",
+    "scenario": "An AI assistant analyzes internal security logs and threat intelligence to recommend investigation steps. It runs within organizational cloud infrastructure with security analyst oversight."
+  },
+  {
+    "title": "Automated Employee Decisions",
+    "scenario": "AI processes employee performance and HR records to recommend promotions. Managers use these recommendations as the primary decision input."
+  }
+]

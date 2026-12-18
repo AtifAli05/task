@@ -1,0 +1,114 @@
+@import "tailwindcss";
+@layer base {
+  body {
+    background: #f4f6fa;
+    color: #142340;
+    font:
+      14px/1.55 Arial,
+      Helvetica,
+      sans-serif;
+  }
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 3px;
+  }
+  input,
+  textarea,
+  select {
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    width: 100%;
+    padding: 11px 13px;
+    font-weight: 400;
+  }
+  label {
+    display: grid;
+    gap: 6px;
+    font-weight: 600;
+  }
+  h1,
+  h2,
+  h3 {
+    font-weight: 650;
+    line-height: 1.22;
+    letter-spacing: -0.024em;
+  }
+  h1 {
+    font-size: 1.85rem;
+  }
+  h2 {
+    font-size: 1.18rem;
+  }
+  p,
+  blockquote,
+  pre,
+  h2,
+  h3,
+  summary,
+  td {
+    overflow-wrap: anywhere;
+  }
+  pre {
+    white-space: pre-wrap;
+    font-size: 12px;
+  }
+  svg {
+    flex-shrink: 0;
+  }
+}
+@layer components {
+  .panel {
+    @apply rounded-2xl border border-slate-200 bg-white p-5 shadow-xs sm:p-6;
+  }
+  .muted {
+    @apply text-sm text-slate-500;
+  }
+  .eyebrow {
+    @apply text-[11px] font-bold uppercase tracking-[.14em] text-slate-500;
+  }
+  .line {
+    @apply flex items-center gap-2;
+  }
+  .warn {
+    @apply rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-950;
+  }
+  .gridfield {
+    background-color: #091831;
+    background-image:
+      radial-gradient(circle at 22% 50%, #134c914d, transparent 45%),
+      linear-gradient(#ffffff08 1px, transparent 1px),
+      linear-gradient(90deg, #ffffff08 1px, transparent 1px);
+    background-size:
+      auto,
+      56px 56px,
+      56px 56px;
+  }
+  .status {
+    @apply inline-flex items-center gap-1.5 rounded-md bg-slate-100 px-2 py-1 text-xs font-semibold capitalize text-slate-600;
+  }
+  .approved,
+  .low {
+    @apply bg-emerald-50 text-emerald-800;
+  }
+  .awaiting_review,
+  .medium {
+    @apply bg-amber-50 text-amber-800;
+  }
+  .rejected,
+  .critical,
+  .failed {
+    @apply bg-rose-50 text-rose-800;
+  }
+  .high {
+    @apply bg-orange-50 text-orange-800;
+  }
+  .running,
+  .queued {
+    @apply bg-blue-50 text-blue-700;
+  }
+}
