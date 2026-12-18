@@ -57,9 +57,9 @@ SentinelAI helps analysts turn a scenario and supporting text into a reviewable 
 
 | View | Preview |
 | --- | --- |
-| SentinelAI Overview | ![SentinelAI Overview](demo/sentinel%20ai%20overview.png) |
+| SentinelAI Overview | ![SentinelAI Overview](demo/sentinalaioverview.png) |
 | Cyber Assessments | ![Cyber Assessments](demo/CyberAssesments.png) |
-| Knowledge Base | ![Knowledge Base](demo/knowlwedgebase.png) |
+| Knowledge Base | ![Knowledge Base](demo/Auditlogs.png) |
 | Audit Logs | ![Audit Logs](demo/Auditlogs.png) |
 
 ## Acme Financial Services
