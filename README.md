@@ -48,3 +48,25 @@ Rebuild after corpus changes, reindex, then re-upload tenant PDFs after embeddin
 - [Requirements](docs/PROJECT_REQUIREMENTS.md) and [implementation plan](docs/IMPLEMENTATION_PLAN.md)
 - [Architecture](docs/ARCHITECTURE.md), [database](docs/DATABASE_DESIGN.md) and [workflow](docs/AGENT_WORKFLOW.md)
 - [Development and evaluation](docs/DEVELOPMENT.md), [threat model](docs/THREAT_MODEL.md) and [deployment topology](infrastructure/README.md)
+
+# SentinelAI – Security & Compliance Intelligence Platform
+
+SentinelAI helps analysts turn a scenario and supporting text into a reviewable assessment. Reviewers can inspect exact quotations, source snapshots, missing information, recommendations and the workflow history before recording a decision.
+
+## Demo & Screenshots
+
+| View | Preview |
+| --- | --- |
+| SentinelAI Overview | ![SentinelAI Overview](demo/sentinel%20ai%20overview.png) |
+| Cyber Assessments | ![Cyber Assessments](demo/CyberAssesments.png) |
+| Knowledge Base | ![Knowledge Base](demo/knowlwedgebase.png) |
+| Audit Logs | ![Audit Logs](demo/Auditlogs.png) |
+
+## Acme Financial Services
+
+The active workflow assesses AI-001 through AI-008 on every case. See [Acme assessment rules](docs/ACME.md) for authority, risk thresholds, training examples, review and verification limits.
+
+On this prepared Windows machine the database and offline index have already been seeded. Set MODEL_KEY in .env for your approved model endpoint and run the following command from PowerShell. Leave credentials blank to browse the register and policy library without model calls.
+
+```powershell
+.\backend\.venv\Scripts\python.exe scripts\windows_dev.py
