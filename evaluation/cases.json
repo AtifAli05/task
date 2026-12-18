@@ -1,0 +1,20 @@
+[
+  {
+    "domain": "identity",
+    "control": "AC-6",
+    "scenario": "Our support department has permanent global administrator privileges. Assess least privilege.",
+    "evidence": "42 agents retain administrator roles despite requiring read-only access."
+  },
+  {
+    "domain": "resilience",
+    "control": "CP-9",
+    "scenario": "Our only payroll backups are on the payroll host. Evaluate protection from deletion.",
+    "evidence": "The same administrator can delete production data and all backup copies."
+  },
+  {
+    "domain": "monitoring",
+    "control": "AU-6",
+    "scenario": "Application audit records are collected but no one reviews them. Assess audit review and escalation.",
+    "evidence": "There is no assigned reviewer or schedule for audit record analysis."
+  }
+]
